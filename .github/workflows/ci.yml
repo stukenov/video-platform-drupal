@@ -10,6 +10,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: "8.2"
+          php-version: "8.4"
       - run: find . -name "*.php" -not -path "./vendor/*" | head -50 | xargs -I{} php -l {} || true
       - run: echo "Deps have known issues - syntax check only"
